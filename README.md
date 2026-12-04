@@ -6,14 +6,13 @@
 
 <p>
   <a href="https://nejamulhaque.vercel.app/"><img src="https://img.shields.io/badge/☁️_Cloud_&_DevOps_Portfolio-00E5FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Cloud and DevOps Portfolio"/></a>
-  <a href="https://haqueandsons.vercel.app/"><img src="https://img.shields.io/badge/💼_Haque_And_Sons-7B5CFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Haque And Sons"/></a>
 </p>
 
 <p>
   <a href="https://github.com/NejamulHaque"><img src="https://komarev.com/ghpvc/?username=NejamulHaque&style=flat-square&color=00D9FF&label=Profile+Views" alt="Profile Views"/></a>
   <a href="https://github.com/NejamulHaque?tab=followers"><img src="https://img.shields.io/github/followers/NejamulHaque?style=flat-square&color=00D9FF&label=Followers" alt="Followers"/></a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Internships%20%26%20Full--Time%20('27)-00FF9D?style=flat-square" alt="Status"/>
-  <img src="https://img.shields.io/badge/Focus-Cloud%20%7C%20DevOps%20%7C%20SRE-7B5CFA?style=flat-square" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Focus-Cloud%20%7C%20DevOps%20%7C%20DevSecOps-7B5CFA?style=flat-square" alt="Focus"/>
 </p>
 
 <br>
@@ -30,11 +29,9 @@
 
 > *"I don't just write code — I provision, automate, and harden the cloud infrastructure it runs on."*
 
-I'm **Nejamul Haque** — a 4th-year B.Tech Computer Science & Engineering student (Class of 2027) focused on **Cloud Engineering, DevOps Automation, and Linux Infrastructure**. I build reproducible cloud environments with Infrastructure as Code (IaC), containerized workloads, and automated CI/CD pipelines with built-in security and quality checks.
+I'm **Nejamul Haque** — a 4th-year B.Tech Computer Science & Engineering student (Class of 2027) aiming for **Junior DevOps and Cloud Engineer** roles with a DevSecOps focus. I build AWS infrastructure with Terraform, containerized workloads, and CI/CD pipelines with built-in security checks.
 
-* 🌐 **Live Portals:**
-  * **Cloud & DevOps Portfolio:** [nejamulhaque.vercel.app](https://nejamulhaque.vercel.app/)
-  * **Haque & Sons (Tech & Student Portal):** [haqueandsons.vercel.app](https://haqueandsons.vercel.app/)
+* 🌐 **Portfolio:** [nejamulhaque.vercel.app](https://nejamulhaque.vercel.app/)
 * ⚙️ **Infrastructure & CI/CD Automation:** Automated Terraform validation, container builds, secret scanning, and deployment pipelines via GitHub Actions.
 * 🛠️ **Systems & Tooling Builder:** Creator of *terraform-aws-infra*, *k8s-mongodb-deployment*, *Sentinel Daemon*, *GitShield*, *Irus AI*, and *infra-monitor*.
 * 👮 **Industry & Field Experience:** Cyber Security Intern @ Amroha Police, UP Police (APCSIP-2026).
@@ -60,8 +57,6 @@ I'm **Nejamul Haque** — a 4th-year B.Tech Computer Science & Engineering stude
       <p>
         <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge&logo=cisco&logoColor=white" alt="TCP/IP"/>
         <img src="https://img.shields.io/badge/iptables%2FUFW-D32F2F?style=for-the-badge&logo=linux&logoColor=white" alt="iptables"/>
-        <img src="https://img.shields.io/badge/Fail2ban-111111?style=for-the-badge&logo=shield&logoColor=white" alt="Fail2ban"/>
-        <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
       </p>
     </td>
   </tr>
@@ -81,7 +76,6 @@ I'm **Nejamul Haque** — a 4th-year B.Tech Computer Science & Engineering stude
         <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
         <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
         <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-        <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
       </p>
     </td>
   </tr>
@@ -99,8 +93,8 @@ I'm **Nejamul Haque** — a 4th-year B.Tech Computer Science & Engineering stude
       <h3>🛡️ Automation, Scanning & Monitoring</h3>
       <p>
         <img src="https://img.shields.io/badge/IaC%20%26%20Image%20Scan-Trivy-7B5CFA?style=for-the-badge&logo=snyk&logoColor=white" alt="Trivy"/>
-        <img src="https://img.shields.io/badge/Code%20Quality-Semgrep%20%7C%20Bandit-FF6B6B?style=for-the-badge&logo=sonarqube&logoColor=white" alt="Code Quality"/>
-        <img src="https://img.shields.io/badge/Observability-Prometheus%20%7C%20Grafana-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus and Grafana"/>
+        <img src="https://img.shields.io/badge/Code%20Quality-Bandit-FF6B6B?style=for-the-badge&logo=sonarqube&logoColor=white" alt="Code Quality"/>
+        <img src="https://img.shields.io/badge/Testing-Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
         <img src="https://img.shields.io/badge/Secrets-GitShield-00D9FF?style=for-the-badge&logo=vault&logoColor=white" alt="Secrets"/>
       </p>
     </td>
@@ -118,24 +112,24 @@ I'm **Nejamul Haque** — a 4th-year B.Tech Computer Science & Engineering stude
     <th width="42%">Architecture & Engineering Impact</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/NejamulHaque/terraform-aws-infra"><b>terraform-aws-infra</b></a><br><sub>Modular AWS Cloud IaC</sub></td>
+    <td><a href="https://github.com/NejamulHaque/terraform-aws-infra"><b>terraform-aws-infra</b></a><br><sub>AWS Cloud IaC</sub></td>
     <td><code>Terraform</code> <code>AWS</code> <code>Trivy</code> <code>Actions</code></td>
-    <td>Provisions AWS VPC, Subnets, Security Groups, EC2, and SSE-S3 encrypted static hosting via modular HCL with automated <code>terraform fmt/validate</code> and Trivy policy checks in CI.</td>
+    <td>Provisions an encrypted, versioned S3 static site, VPC, public subnet, least-privilege security group and IMDSv2-hardened EC2, with <code>terraform fmt/validate</code> and Trivy IaC scanning in CI.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/NejamulHaque/k8s-mongodb-deployment"><b>k8s-mongodb-deployment</b></a><br><sub>Multi-Tier Kubernetes Stack</sub></td>
     <td><code>Kubernetes</code> <code>MongoDB</code> <code>YAML</code></td>
-    <td>Orchestrates a persistent MongoDB StatefulSet/Deployment alongside a Mongo Express admin UI using Kubernetes native Secrets, ConfigMaps, and PersistentVolumeClaims.</td>
+    <td>Deploys MongoDB with a Mongo Express admin UI on Kubernetes using Deployments, Services, ConfigMaps and Secrets. Next upgrade: StatefulSet with a PVC.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/NejamulHaque/Irus-AI"><b>Irus AI</b></a><br><sub>Containerized AI Assistant</sub></td>
     <td><code>Python</code> <code>Flask</code> <code>PostgreSQL</code> <code>Docker</code></td>
-    <td>Multi-modal AI assistant (Chat, Search, Doc QA, Memory) deployed via an automated CI/CD pipeline (<code>Gitleaks → Bandit → Trivy → Pytest</code>).</td>
+    <td>Multi-modal AI assistant (Chat, Search, Doc QA, Memory) deployed on Render through a 4-stage GitHub Actions pipeline (<code>Gitleaks → Bandit → pip-audit → Trivy → Pytest</code>).</td>
   </tr>
   <tr>
     <td><a href="https://github.com/NejamulHaque/sentinel-daemon"><b>Sentinel Daemon</b></a><br><sub>Linux Firewall Automation</sub></td>
     <td><code>Python</code> <code>systemd</code> <code>iptables</code> <code>Linux</code></td>
-    <td>Background Linux daemon parsing SSH logs in real time to enforce kernel-level <code>iptables</code> blocks. Mitigated <b>14 brute-force IPs</b> in 72 hours at <b>1.8ms</b> latency with <b>0</b> false positives.</td>
+    <td>Linux daemon that tails SSH auth logs and blocks repeated failures through a privilege-separated <code>iptables</code> helper, with TTL-based unblocking, an append-only audit log and a STRIDE threat model.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/NejamulHaque/GitShield"><b>GitShield</b></a><br><sub>Pre-Commit Secret Auditor</sub></td>
@@ -150,7 +144,7 @@ I'm **Nejamul Haque** — a 4th-year B.Tech Computer Science & Engineering stude
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [infra-monitor](https://github.com/NejamulHaque/infra-monitor) | Automated Linux SRE telemetry auditing HTTP latency, disk utilization, and service health | Python, Bash, Linux, Cron |
+| [infra-monitor](https://github.com/NejamulHaque/infra-monitor) | Zero-dependency monitor for HTTP uptime and latency, disk usage and SSH brute-force attempts, run every 6 hours | Python, GitHub Actions, Linux |
 | [threat-log-parser](https://github.com/NejamulHaque/threat-log-parser) | Parses web access logs for SQLi/XSS anomalies and enriches flagged IPs via threat feeds | Python, REST APIs, JSON |
 | [CollabSheets](https://github.com/NejamulHaque/CollabSheets) | Real-time collaborative spreadsheet web app powered by WebSockets | React, Node.js, WebSockets, PostgreSQL |
 | [ProResume-Builder](https://github.com/NejamulHaque/ProResume-Builder) | ATS-friendly resume builder SaaS with authentication and database persistence | Next.js, Node.js, PostgreSQL |
@@ -170,20 +164,21 @@ I'm **Nejamul Haque** — a 4th-year B.Tech Computer Science & Engineering stude
 graph LR
     A[Developer Commit] -->|Pre-Commit| B{Secret Check<br/>GitShield}
     B -->|Clean| C[GitHub Actions CI]
-    C --> D{Code & Lint<br/>Semgrep / Bandit}
-    D -->|Pass| E{IaC & Config Scan<br/>Terraform + Trivy}
-    E -->|Pass| F[Build Docker Image]
-    F --> G{Image Scan<br/>Trivy}
-    G -->|Pass| H[Deploy K8s / AWS]
-    H --> I{Monitoring & Alerts<br/>Prometheus / Grafana}
-    I --> J[Continuous Feedback]
-    B -->|Blocked| K[❌ Reject Commit]
+    C --> D{Secrets<br/>Gitleaks}
+    D -->|Pass| E{SAST<br/>Bandit}
+    E -->|Pass| F{Dependencies<br/>pip-audit}
+    F -->|Pass| G{Image and IaC Scan<br/>Trivy}
+    G -->|Pass| H[Pytest]
+    H -->|Pass| I[Deploy to Render]
+    B -->|Blocked| K[Reject Commit]
     D -->|Fail| K
     E -->|Fail| K
+    F -->|Fail| K
     G -->|Fail| K
+    H -->|Fail| K
 
     style A fill:#00D9FF,stroke:#00D9FF,color:#000
-    style J fill:#00FF9D,stroke:#00FF9D,color:#000
+    style I fill:#00FF9D,stroke:#00FF9D,color:#000
     style K fill:#FF6B6B,stroke:#FF6B6B,color:#000
 ```
 
@@ -216,8 +211,9 @@ graph LR
 | :--- | :--- | :--- |
 | ✅ **Completed** | **AWS Cloud & Virtualization Foundations (5 Verified Badges)** | AWS Core Services, Cloud Security & Cost Management, Containerization & Virtualization |
 | ✅ **Completed** | **Amroha Police Cyber Security Internship (APCSIP-2026)** | Network Forensics, Threat Analysis & System Defense |
-| 🔄 **In Progress** | **AWS Certified Cloud Practitioner · HashiCorp Terraform Associate** | AWS Architecture, IAM, VPC & Infrastructure as Code |
-| 🎯 **Next Target** | **CKAD (Certified Kubernetes Application Developer) · RHCSA** | Container Orchestration, Cluster Operations & Linux Admin |
+| ✅ **Completed** | **IIT Bombay Spoken Tutorial: Git (83.3%), Python (80.0%)** | Version Control, Python |
+| 🔄 **In Progress** | **AWS Certified Cloud Practitioner** | AWS Architecture, IAM, VPC & Cloud Fundamentals |
+| 🎯 **Next Target** | **HashiCorp Terraform Associate** | Infrastructure as Code |
 
 ---
 
@@ -225,11 +221,10 @@ graph LR
 
 <p align="center">
   <a href="https://nejamulhaque.vercel.app/"><img src="https://img.shields.io/badge/☁️_Cloud_&_DevOps_Portfolio-00E5FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Cloud Portfolio"/></a>
-  <a href="https://haqueandsons.vercel.app/"><img src="https://img.shields.io/badge/💼_Haque_And_Sons_Agency-7B5CFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Haque And Sons Agency"/></a>
 </p>
 
 <p align="center">
-  <a href="mailto:nejamulhaque.works@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:nejamulhaque.05@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/NejamulHaque"><img src="https://img.shields.io/badge/GITHUB-7B5CFA?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://linkedin.com/in/nejamulhaque"><img src="https://img.shields.io/badge/LINKEDIN-00E5FF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/></a>
   <a href="https://nejamulhaque.medium.com/"><img src="https://img.shields.io/badge/MEDIUM-00FF9D?style=for-the-badge&logo=medium&logoColor=black" alt="Medium"/></a>
