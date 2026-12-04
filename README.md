@@ -65,7 +65,6 @@ I'm **Nejamul Haque** — a 4th-year B.Tech Computer Science & Engineering stude
       <h3>💻 Languages & Scripting</h3>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
         <img src="https://img.shields.io/badge/HCL%20%2F%20YAML-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="HCL and YAML"/>
       </p>
